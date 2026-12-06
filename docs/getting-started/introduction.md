@@ -22,7 +22,7 @@ It's especially useful if you want to quickly set up and start using your *favor
   *Apply ready-made setups for key tools and applications.*  
 
 - **Window Manager Installation**  
-  *Install and configure popular window managers such as DWM, Bspwm, with more on the way in future updates.*  
+  *Install and configure popular window managers such as DWM, with more on the way in future updates.*  
 
 ## Why Choose Carch?
 

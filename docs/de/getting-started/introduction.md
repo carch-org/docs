@@ -22,7 +22,7 @@ Es ist besonders nützlich, wenn Sie schnell Ihre *Lieblings-Apps* auf einem sau
   *Wenden Sie fertige Setups für wichtige Tools und Anwendungen an.*  
 
 - **Installation von Window Managern**  
-  *Installieren und konfigurieren Sie beliebte Fenstermanager wie DWM, Bspwm, mit weiteren in zukünftigen Updates.*
+  *Installieren und konfigurieren Sie beliebte Fenstermanager wie DWM, mit weiteren in zukünftigen Updates.*
 
 ## Warum Carch wählen?
 
