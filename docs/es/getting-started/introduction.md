@@ -22,7 +22,7 @@ Es especialmente útil si quieres configurar rápidamente y comenzar a usar tus 
   *Aplica configuraciones listas para usar para herramientas y aplicaciones clave.*  
 
 - **Instalación de Gestores de Ventanas**  
-  *Instale y configure administradores de ventanas populares como DWM, Bspwm, con más en camino en futuras actualizaciones.*
+  *Instale y configure administradores de ventanas populares como DWM, con más en camino en futuras actualizaciones.*
 
 ## ¿Por Qué Elegir Carch?
 
